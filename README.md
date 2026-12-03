@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Pelin Uçar 👋
 
-<!--
-**PelinUcar/PelinUcar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student interested in game design, focusing on game mechanics, level design and narrative design. I'm currently learning C# to bring my ideas to life.
 
-Here are some ideas to get you started:
+- 🌱 **Currently learning:** C#, Game Design, Level Design, Narrative Design
+- 🎯 **Goal:** Creating and publishing my own playable levels, mechanics, and stories
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Merhaba, ben Pelin Uçar 👋
+
+Oyun geliştirme dünyasını keşfeden bir öğrenciyim; özellikle oyun mekanikleri, bölüm tasarımı ve hikaye anlatımı üzerine kendimi geliştiriyorum. Fikirlerimi hayata geçirmek için şu an C# öğreniyorum.
+
+- 🌱 **Şu an öğreniyorum:** C#, Game Design, Level Design, Narrative Design
+- 🎯 **Hedefim:** Kendi oyun mekaniklerimi, bölümlerimi ve hikayelerimi tasarlayıp yayınlamak
